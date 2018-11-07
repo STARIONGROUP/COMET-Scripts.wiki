@@ -28,6 +28,12 @@ pip install git+https://github.com/pythonnet/pythonnet
 
 The library has not been tested on a MacOS environment yet but it should be supported nonetheless by installing the same dependencies but for MacOS.
 
+# Installation in a Windows10 environment
+
+
+
+pythonnet can be installed directly from [https://pypi.org/project/pythonnet/#files](https://pypi.org/project/pythonnet/#files)
+
 # Installation CDP4-Scripts
 Installation the library is only about unzipping the *.dll files to the directory of your choice.
 

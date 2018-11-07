@@ -21,5 +21,69 @@ The purpose of this page is to describe the commands available provided by the C
         # proxy-url: the proxy url (optional, default to empty)
         # Service-Type: the service type (CDP4 or WSP, default to 'CDP4')
 
+# Session Management
+A couple of functions are provided to manage the user session.
 
+    service = Cdp4Service('user', 'pass', 'https://cdp4service.com')
+    
+    # The following loads an iteration based on:
+    #     the engineering-model shortname, 
+    #     the iteration-number and 
+    #     the domain-of-expertise for the current user
+    iteration = service.LoadIteration('<model-shortname>', <iteration-number>, '<domain-shortname>')
+
+    # This refreshes the data of the current session
+    service.Refresh()
+
+    # This reloads the data of the current session
+    service.Reload()
+
+    # This closes the current session by emptying the loaded data
+    service.CloseSession()
+
+# Reading Engineering-Model Data
+To read engineering-model data an iteration shall be loaded first.
+All functions in the API is based on the "**model-code**" of the object which are also used in Excel.
+
+    service = Cdp4Service('user', 'pass', 'https://cdp4service.com')
+    iteration = service.LoadIteration('model', 1, 'SYS')
+
+    # Getting an element-definition or element-usage object
+    # An element-definition (ED) code is just its short-name
+    # An element-usage (EU) code is defined as <ED-shortname>.<EU-shortname>
+    element = service.Read.GetElementByModelCode(iteration, 'element.code')
+
+    # Getting a Parameter, ParameterOverride or ParameterSubscription (if <get-domain-value> is true)
+    # If <get-domain-value> is true the subscription of the current domain will always be returned if it exists.
+    # otherwise the parameter or override is returned
+    parameter = service.Read.GetParameterByModelCode(iteration, 'parameter.code', <get-domain-value>)
+
+    # Getting a ParameterValueSet, ParameterOverrideValueSet or ParameterSubscriptionValueSet (if <get-domain-value> is true)
+    # If <get-domain-value> is true the ParameterSubscriptionValueSet of the current domain will always be returned if it exists.
+    # otherwise the ParameterValueSet or ParameterOverrideValueSet is returned
+    valueset = service.Read.GetValueSetByModelCode(iteration, 'value-set.code', <get-domain-value>)
+
+    # Getting the actual-value of a value-set for the current domain 
+    # the value from a subscription is always returned if it exists
+    value = service.Read.GetDomainActualValue(iteration, 'value-set.code')
+
+    # Getting the manual-value of a value-set for the current domain 
+    # the value from a subscription is always returned if it exists
+    value = service.Read.GetDomainManualValue(iteration, 'value-set.code')
+
+    # Getting the computed-value of a value-set for the current domain 
+    # the value from a subscription is always returned if it exists
+    value = service.Read.GetDomainComputedValue(iteration, 'value-set.code')
+
+    # Getting the computed-value of a value-set for the current domain 
+    # the value from a subscription is always returned if it exists
+    value = service.Read.GetDomainReferencedValue(iteration, 'value-set.code')
+
+    # Getting the published-value of a value-set
+    value = service.Read.GetDomainPublishedValue(iteration, 'value-set.code')
+
+
+
+    
+    
 

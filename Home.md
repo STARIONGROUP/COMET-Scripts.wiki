@@ -35,8 +35,8 @@ AppVeyor is used to build and test the CDP4-Scripts library
 
 Branch | Build Status
 ------- | :------------
-Master |  [![Build Status](https://ci.appveyor.com/api/projects/status/xxx/branch/master?svg=true)](https://ci.appveyor.com/api/projects/status/xxx)
-Development |  [![Build Status](https://ci.appveyor.com/api/projects/status/xxx/branch/development?svg=true)](https://ci.appveyor.com/api/projects/status/xxx)
+Master |  [![Build Status](https://ci.appveyor.com/api/projects/status/ff9qkg50yvkgi811/branch/master?svg=true)](https://ci.appveyor.com/api/projects/status/ff9qkg50yvkgi811)
+Development |  [![Build Status](https://ci.appveyor.com/api/projects/status/ff9qkg50yvkgi811/branch/development?svg=true)](https://ci.appveyor.com/api/projects/status/ff9qkg50yvkgi811)
 
 ## Other Links
 

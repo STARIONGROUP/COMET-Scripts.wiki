@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 The purpose of this page is to describe the commands available provided by the CDP4-Scripts library in a Python 3.x environment.
 
-# Importing the library and Initialization
+## Importing the library and Initialization
 
     import sys
     import clr
@@ -21,7 +21,8 @@ The purpose of this page is to describe the commands available provided by the C
         # proxy-url: the proxy url (optional, default to empty)
         # Service-Type: the service type (CDP4 or WSP, default to 'CDP4')
 
-# Session Management
+## Session Management
+
 A couple of functions are provided to manage the user session.
 
     service = Cdp4Service('user', 'pass', 'https://cdp4service.com')
@@ -41,7 +42,8 @@ A couple of functions are provided to manage the user session.
     # This closes the current session by emptying the loaded data
     service.CloseSession()
 
-# Reading Engineering-Model Data
+## Reading Engineering-Model Data
+
 To read engineering-model data an iteration shall be loaded first.
 All functions in the API is based on the "**model-code**" of the object which are also used in Excel.
 

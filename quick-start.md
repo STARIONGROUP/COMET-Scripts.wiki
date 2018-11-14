@@ -86,6 +86,3 @@ All functions in the API is based on the "**model-code**" of the object which ar
 # Exploring an object
 
 More information can be retrieved from the returned objects by navigating into them. These objects follow the ECSS-E-TM-10-25A data-model which information can be obtained from ESA by following the instructions in the following page [https://github.com/RHEAGROUP/CDP4-SDK-Community-Edition/wiki/ECSS-E-TM-10-25A-Annex-A](https://github.com/RHEAGROUP/CDP4-SDK-Community-Edition/wiki/ECSS-E-TM-10-25A-Annex-A)
-    
-    
-
